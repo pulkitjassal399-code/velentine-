@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: pink;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    color: hotpink;
+    overflow: hidden;
+}
+
+h1 {
+    margin-bottom: 40px;
+    font-size: 2.2rem;
+    text-align: center;
+}
+
+.buttons {
+    position: relative;
+    width: 300px;
+    height: 120px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+#yesBtn {
+  border: 2px solid #ff4f9a;
+    background: transparent ;
+    color: #ff4f9a;
+    position: absolute;
+    left: 0;
+}
+
+#yesBtn.hover {
+      background: #ff4f9a;
+      color: black;
+      transform: scale(1.05);
+}
+
+#noBtn {
+    background: #ff1e56;
+    color: hotpink;
+    position: absolute;
+    margin-left: 180px;
+    
+}

@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* --- General Page Setup --- */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: pink; /* Black background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+/* --- Glowing Header --- */
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 5em;
+  color: #ff4f9a; /* Hot pink */
+  text-align: center;
+  animation: glow 1.5s ease-in-out infinite alternate;
+  text-shadow:
+    0 0 1px #ff4f9a,
+    0 0 2px #ff4f9a,
+    0 0 4px #ff4f9a,
+    0 0 8px #ff1c77;
+  z-index: 2;
+  margin: 0 20px;
+}
+
+@keyframes glow {
+  0% {
+    text-shadow:
+      0 0 5px #ff4f9a,
+      0 0 10px #ff4f9a,
+      0 0 20px #ff4f9a,
+      0 0 40px #ff1c77;
+  }
+  50% {
+    text-shadow:
+      0 0 10px #ff4f9a,
+      0 0 20px #ff4f9a,
+      0 0 30px #ff4f9a,
+      0 0 50px #ff1c77;
+  }
+  100% {
+    text-shadow:
+      0 0 5px #ff4f9a,
+      0 0 10px #ff4f9a,
+      0 0 20px #ff4f9a,
+      0 0 40px #ff1c77;
+  }
+}
+
+/* --- Button --- */
+.next-btn {
+  position: absolute;
+  bottom: 50px;
+  padding: 15px 35px;
+  font-size: 1.2em;
+  background: transparent;
+  color: #ff4f9a;
+  border: 2px solid #ff4f9a;
+  cursor: pointer;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  z-index: 2;
+}
+
+.next-btn:hover {
+  background: #ff4f9a;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* --- Floating Hearts --- */
+.heart {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: #ff4f9a;
+  transform: rotate(-45deg);
+  animation: float 6s linear infinite;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: #ff4f9a;
+  border-radius: 50%;
+}
+
+.heart::before {
+  top: -10px;
+  left: 0;
+}
+
+.heart::after {
+  left: 10px;
+  top: 0;
+}
+
+@keyframes float {
+  0% { transform: translateY(0) rotate(-45deg); opacity:1;}
+  100% { transform: translateY(-1000px) rotate(-45deg); opacity:0;}
+}

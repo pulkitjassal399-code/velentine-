@@ -1,0 +1,44 @@
+body{
+    background-color: pink;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 5em;
+  color: #ff4f9a; /* Hot pink */
+  text-align: center;
+  animation: glow 1.5s ease-in-out infinite alternate;
+  text-shadow:
+    0 0 1px #ff4f9a,
+    0 0 2px #ff4f9a,
+    0 0 4px #ff4f9a,
+    0 0 8px #ff1c77;
+  z-index: 2;
+  margin: 0 20px;
+}
+
+.next-btn {
+  position: absolute;
+  margin-left: 700px;
+  bottom: 50px;
+  padding: 15px 35px;
+  font-size: 1.2em;
+  background: transparent;
+  color: #ff4f9a;
+  border: 2px solid #ff4f9a;
+  cursor: pointer;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  z-index: 2;
+}
+
+.next-btn:hover {
+  background: #ff4f9a;
+  color: #000;
+  transform: scale(1.05);
+}
+
+#img{
+  margin-left: 550PX;
+}
